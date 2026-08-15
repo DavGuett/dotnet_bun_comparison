@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>.NET → Bun</title>
+    <meta
+      name="description"
+      content="An interactive course that teaches Node and Bun to .NET developers."
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>🥟</text></svg>"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <span class="brand-mark">C#</span>
+          <span class="brand-arrow">→</span>
+          <span class="brand-mark brand-mark-bun">TS</span>
+          <div class="brand-text">
+            <strong>.NET to Bun</strong>
+            <small id="brand-sub">loading…</small>
+          </div>
+        </div>
+
+        <nav id="nav" class="nav" aria-label="Lessons"></nav>
+
+        <div class="sidebar-foot">
+          <div class="progress-summary">
+            <div class="progress-track"><div class="progress-fill" id="overall-fill"></div></div>
+            <span id="overall-label">0 / 0</span>
+          </div>
+          <button class="btn btn-ghost btn-sm" id="reset-progress">Reset progress</button>
+        </div>
+      </aside>
+
+      <main class="main" id="main">
+        <div class="loading">Loading the course…</div>
+      </main>
+    </div>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle lesson list">☰</button>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

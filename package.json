@@ -1,0 +1,17 @@
+{
+  "name": "dotnet-to-bun",
+  "version": "1.0.0",
+  "description": "An interactive course that teaches Node/Bun to .NET developers",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun --hot src/server.ts",
+    "start": "bun src/server.ts",
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.6.0"
+  }
+}
